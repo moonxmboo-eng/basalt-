@@ -215,7 +215,7 @@ int main(int argc, char** argv) {
             budget_dropped += (long) (ref_cnt[7] + ref_cnt[8]);
         }
         cudaFree(d_ram);
-        std::printf("route_ssd_budget parity: 2000 windows (256x8 & 512x10), %ld entries dropped, %d mismatches\n",
+        std::printf("route_ssd_budget parity: 2000 windows (256x8 & 512x10), %ld entries dropped, %ld mismatches\n",
                     budget_dropped, bad);
     }
     return bad == 0 && dropped > 0 && budget_dropped > 0 ? 0 : 1;
