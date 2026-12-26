@@ -268,8 +268,8 @@ void usage() {
                  "                       auto when not set: what fits);\n"
                  "                       a budget that would leave less than the RAM floor free is refused, naming\n"
                  "                       the largest safe value.\n"
-                 "  --expert-file-cache-mib N  Flash-Next: cap the file-cache allowance when sizing the RAM expert tier;\n"
-                 "                       keeps room for the two layers being read. 0 uses the default allowance.\n",
+                 "  --expert-file-cache-mib N  On supported models, cap the file-cache allowance when sizing the RAM\n"
+                 "                       expert tier. Keeps room for the two layers being read. 0 uses the default.\n",
                  (long long) basalt::program::kDefaultContext);
 }
 
